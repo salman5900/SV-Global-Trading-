@@ -77,10 +77,84 @@
   clip-path: none !important;
 }
 
+/* Editorial Hero Entrance & Gravity Settle (GPU-only: transform + opacity) */
+@keyframes heroFadeUp16 {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroFadeUp12 {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroFadeUp10 {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroGravitySettle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -18px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.hero-enter-h1 {
+  will-change: transform, opacity;
+  animation: heroFadeUp16 700ms cubic-bezier(0.22, 1, 0.36, 1) 0ms both;
+}
+
+.hero-enter-sub {
+  will-change: transform, opacity;
+  animation: heroFadeUp12 600ms cubic-bezier(0.22, 1, 0.36, 1) 150ms both;
+}
+
+.hero-enter-cta {
+  will-change: transform, opacity;
+  animation: heroFadeUp10 500ms cubic-bezier(0.22, 1, 0.36, 1) 280ms both;
+}
+
+.hero-gravity-settle {
+  will-change: transform, opacity;
+  animation: heroGravitySettle 900ms cubic-bezier(0.22, 1, 0.36, 1) 100ms both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .hero-enter-h1,
+  .hero-enter-sub,
+  .hero-enter-cta,
+  .hero-gravity-settle {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
