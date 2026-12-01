@@ -74,6 +74,12 @@ npm run preview
 
 ---
 
+## Deployment (GitHub Pages)
+
+- **Repository:** `https://github.com/salman5900/SV-Global-Trading-.git`
+- **Live URL:** `https://salman5900.github.io/SV-Global-Trading-/`
+- Pushing to `main` triggers [.github/workflows/deploy.yml](./.github/workflows/deploy.yml), which builds `dist/` with `base: '/SV-Global-Trading-/'` (and generates `dist/404.html` for React Router SPA routes) and deploys via GitHub Pages Actions.
+
 ## MVP Configuration Notes
 
 - **WhatsApp Testing Line:** All Trade Inquiry WhatsApp links currently route to the testing number configured via `WHATSAPP_TEST_NUMBER` in `src/data/products.ts`. Replace this value and add official contact details to `src/pages/ContactPage.tsx` and `src/components/Footer.tsx` prior to production launch.
