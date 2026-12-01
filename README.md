@@ -78,7 +78,7 @@ npm run preview
 
 - **Repository:** `https://github.com/salman5900/SV-Global-Trading-.git`
 - **Live URL:** `https://salman5900.github.io/SV-Global-Trading-/`
-- Pushing to `main` triggers [.github/workflows/deploy.yml](./.github/workflows/deploy.yml), which builds `dist/` with `base: '/SV-Global-Trading-/'` (and generates `dist/404.html` for React Router SPA routes) and deploys via GitHub Pages Actions.
+- Pushing to `main` triggers [.github/workflows/deploy.yml](./.github/workflows/deploy.yml), which builds `dist/` with `base: '/SV-Global-Trading-/'` (plus `dist/404.html` for React Router SPA routes) and publishes it to the `gh-pages` branch.
 
 ## MVP Configuration Notes
 
