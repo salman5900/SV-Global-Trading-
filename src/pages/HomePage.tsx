@@ -26,9 +26,10 @@ export function HomePage() {
               </h2>
               <p className="max-w-xl text-base leading-relaxed text-[#6E5846]">
                 Supported by experienced professionals, S V Global Trading L.L.C.
-                sources nuts, dried fruits, spices, pulses, chocolates, rice, and
-                cooking oils from trusted partners worldwide—delivering within
-                agreed timeframes at competitive wholesale pricing.
+                sources nuts, dried fruits, pulses, rice, cooking oils,
+                chocolates, and local &amp; imported eggs from trusted partners
+                worldwide—delivering within agreed timeframes at competitive
+                wholesale pricing.
               </p>
               <div className="pt-2">
                 <Link

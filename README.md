@@ -1,6 +1,6 @@
 # S V Global Trading L.L.C. — Trade Catalog Web Application
 
-B2B international commodity trading web application (MVP) for **S V Global Trading L.L.C.**, showcasing wholesale nuts, dried fruits, pulses, rice, cooking oils, and chocolates.
+B2B international commodity trading web application (MVP) for **S V Global Trading L.L.C.**, showcasing wholesale nuts, dried fruits, pulses, rice, cooking oils, chocolates, and local & imported eggs.
 
 > Domain terminology is documented in [GLOSSARY.md](./GLOSSARY.md).
 
@@ -20,10 +20,10 @@ B2B international commodity trading web application (MVP) for **S V Global Tradi
 
 - **Home (`/`)**:
   - Editorial split Hero with staggered GPU-accelerated entrance animations and unified gravity-settle harvest imagery.
-  - Asymmetric, non-conventional **Product Constellation** displaying all 13 **Product Lines**.
+  - Asymmetric, non-conventional **Product Constellation** displaying all 15 **Product Lines**, led by our top-selling nuts and kernels.
   - Company capability overview and Trade Inquiry call-to-action.
 - **Product Catalog (`/products`)**:
-  - Category-filterable **Trade Catalog** (`All`, `Kernels & Inshell`, `Dried Fruits`, `Pulses, Rice & Oil`, `Chocolates`) in a uniform responsive grid.
+  - Category-filterable **Trade Catalog** (`All`, `Kernels & Inshell`, `Dried Fruits`, `Pulses, Rice & Oil`, `Chocolates`, `Fresh Eggs`) in a uniform responsive grid.
 - **Fullscreen Product Dossier (`/products/:slug`)**:
   - Clicking any circular product card expands radially from the click origin into a full-viewport split view with an edge-blended macro photograph on the left, indicative wholesale specifications (`Typical Origins`, `Available Grades`, `Bulk Packaging`, `Shelf Life & Storage`), keyboard navigation (`Esc`, `ArrowLeft`, `ArrowRight`), and a smooth blur-dissolve close transition back to the catalog.
 - **About (`/about`)**:
@@ -37,10 +37,11 @@ B2B international commodity trading web application (MVP) for **S V Global Tradi
 
 | Commodity Category | Product Lines |
 | --- | --- |
-| **Kernels & Inshell** | Almond Kernel, Apricot Kernel, Pistachio Kernel, Walnut Kernel, Walnut Inshell, Cashews, Pistachio Inshell |
-| **Dried Fruits** | Black Raisins, Red Raisins |
+| **Kernels & Inshell** | Almond Kernel, Walnut Kernel, Pistachio Inshell, Cashew Kernel, Roasted Cashew, Pistachio Kernel, Apricot Kernel, Walnut Inshell |
+| **Dried Fruits** | Black Raisins, Golden Raisins |
 | **Pulses, Rice & Oil** | Pulses, Rice, Cooking Oil |
 | **Chocolates** | Chocolates |
+| **Fresh Eggs** | Egg Trading (Local UAE & Imported from India, Turkey, Egypt & GCC Countries) |
 
 ---
 

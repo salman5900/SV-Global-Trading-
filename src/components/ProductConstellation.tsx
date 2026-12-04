@@ -12,16 +12,18 @@ const CONSTELLATION_SLOTS = [
   'lg:col-span-4 lg:justify-self-start lg:translate-y-0',
   'lg:col-span-4 lg:justify-self-center lg:translate-y-14',
   'lg:col-span-4 lg:justify-self-end lg:-translate-y-4',
-  'lg:col-span-5 lg:justify-self-center lg:translate-y-8',
-  'lg:col-span-3 lg:justify-self-center lg:-translate-y-6',
-  'lg:col-span-4 lg:justify-self-end lg:translate-y-4',
+  'lg:col-span-4 lg:justify-self-start lg:translate-y-8',
+  'lg:col-span-4 lg:justify-self-center lg:-translate-y-6',
+  'lg:col-span-4 lg:justify-self-end lg:translate-y-6',
   'lg:col-span-3 lg:justify-self-start lg:-translate-y-4',
   'lg:col-span-3 lg:justify-self-center lg:translate-y-12',
   'lg:col-span-3 lg:justify-self-center lg:-translate-y-2',
   'lg:col-span-3 lg:justify-self-end lg:translate-y-10',
-  'lg:col-span-5 lg:justify-self-center lg:-translate-y-4',
-  'lg:col-span-3 lg:justify-self-center lg:translate-y-12',
+  'lg:col-span-4 lg:justify-self-start lg:-translate-y-4',
+  'lg:col-span-4 lg:justify-self-center lg:translate-y-12',
   'lg:col-span-4 lg:justify-self-end lg:translate-y-2',
+  'lg:col-span-6 lg:justify-self-center lg:translate-y-4',
+  'lg:col-span-6 lg:justify-self-center lg:-translate-y-6',
 ];
 
 export function ProductConstellation() {

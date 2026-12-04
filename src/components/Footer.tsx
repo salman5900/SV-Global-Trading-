@@ -13,8 +13,8 @@ export function Footer() {
             </Link>
             <p className="max-w-md text-sm leading-relaxed text-[#6E5846]">
               International wholesale trading partner supplying nuts, dried fruits,
-              pulses, rice, cooking oils, and chocolates from trusted global
-              origins.
+              pulses, rice, cooking oils, chocolates, and fresh local &amp;
+              imported eggs from trusted global origins.
             </p>
           </div>
 

@@ -51,9 +51,10 @@ export function AboutPage() {
                 <p className="text-base leading-relaxed text-[#6E5846]">
                   Over the years, we have grown to serve clients around the world and
                   become an international trading company. We deal in nuts, dried
-                  fruits, spices, pulses, chocolates, rice, cooking oils, and related
-                  wholesale products—all sourced from trusted supply-chain partners
-                  worldwide.
+                  fruits, spices, pulses, chocolates, rice, cooking oils, local and
+                  imported eggs (India, Turkey, Egypt, and GCC countries), and
+                  related wholesale products—all sourced from trusted supply-chain
+                  partners worldwide.
                 </p>
               </div>
 
@@ -64,15 +65,19 @@ export function AboutPage() {
                 <ul className="divide-y divide-[rgba(36,27,21,0.1)] text-sm font-medium text-[#241B15]">
                   <li className="flex items-center justify-between py-2.5">
                     <span>Tree Nuts &amp; Kernels</span>
-                    <span className="text-xs text-[#6E5846]">Inshell &amp; Shelled</span>
+                    <span className="text-xs text-[#6E5846]">Inshell, Raw &amp; Roasted</span>
                   </li>
                   <li className="flex items-center justify-between py-2.5">
                     <span>Dried Fruits</span>
-                    <span className="text-xs text-[#6E5846]">Black &amp; Red Raisins</span>
+                    <span className="text-xs text-[#6E5846]">Black &amp; Golden Raisins</span>
                   </li>
                   <li className="flex items-center justify-between py-2.5">
                     <span>Grains, Pulses &amp; Edible Oils</span>
                     <span className="text-xs text-[#6E5846]">Bulk Export Lots</span>
+                  </li>
+                  <li className="flex items-center justify-between py-2.5">
+                    <span>Egg Trading</span>
+                    <span className="text-xs text-[#6E5846]">Local, India, Turkey, Egypt &amp; GCC</span>
                   </li>
                   <li className="flex items-center justify-between pt-2.5">
                     <span>Spices &amp; Chocolates</span>

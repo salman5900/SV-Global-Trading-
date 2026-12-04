@@ -23,8 +23,9 @@ export function HeroSection({ onExploreCatalog }: HeroSectionProps) {
 
           <p className="hero-enter-sub max-w-xl text-base sm:text-lg leading-relaxed text-[#6E5846]">
             S V Global Trading L.L.C. partners with international growers and
-            processors to supply wholesale nuts, dried fruits, pulses, rice,
-            cooking oils, and chocolates within agreed timeframes.
+            producers to supply wholesale nuts, dried fruits, pulses, rice,
+            cooking oils, chocolates, and fresh local &amp; imported eggs within
+            agreed timeframes.
           </p>
 
           <div className="hero-enter-cta flex flex-wrap items-center gap-3.5 pt-2">

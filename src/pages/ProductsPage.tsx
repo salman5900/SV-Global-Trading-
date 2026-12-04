@@ -31,8 +31,9 @@ export function ProductsPage() {
             </h1>
             <p className="text-base sm:text-lg leading-relaxed text-[#6E5846]">
               Browse our full portfolio across nuts, dried fruits, pulses, rice,
-              cooking oils, and chocolates. Click any circle for full-bleed
-              imagery and specification details, or request a quote directly.
+              cooking oils, chocolates, and local &amp; imported egg trading.
+              Click any circle for full-bleed imagery and specification details,
+              or request a quote directly.
             </p>
           </header>
         </Reveal>
