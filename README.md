@@ -2,6 +2,8 @@
 
 B2B international commodity trading web application (MVP) for **S V Global Trading L.L.C.**, showcasing wholesale nuts, dried fruits, pulses, rice, cooking oils, chocolates, and local & imported eggs.
 
+**Live Website:** [https://salman5900.github.io/SV-Global-Trading-/](https://salman5900.github.io/SV-Global-Trading-/)
+
 > Domain terminology is documented in [GLOSSARY.md](./GLOSSARY.md).
 
 ---
@@ -77,9 +79,16 @@ npm run preview
 
 ## Deployment (GitHub Pages)
 
-- **Repository:** `https://github.com/salman5900/SV-Global-Trading-.git`
-- **Live URL:** `https://salman5900.github.io/SV-Global-Trading-/`
-- Pushing to `main` triggers [.github/workflows/deploy.yml](./.github/workflows/deploy.yml), which builds `dist/` with `base: '/SV-Global-Trading-/'` (plus `dist/404.html` for React Router SPA routes) and publishes it to the `gh-pages` branch.
+- **Live Website:** [https://salman5900.github.io/SV-Global-Trading-/](https://salman5900.github.io/SV-Global-Trading-/)
+- **Repository:** [https://github.com/salman5900/SV-Global-Trading-](https://github.com/salman5900/SV-Global-Trading-.git)
+
+### How Updates Go Live (No `npm run deploy` Needed)
+
+Unlike React projects that install the `gh-pages` npm package locally and require running `npm run deploy` from your machine, this repository uses **GitHub Actions CI/CD** ([.github/workflows/deploy.yml](./.github/workflows/deploy.yml)):
+
+1. Push your changes to `main` (`git add . && git commit -m "..." && git push origin main`).
+2. GitHub's servers automatically install dependencies, run `npm run build` (with `base: '/SV-Global-Trading-/'` and `dist/404.html` for SPA routes), and publish `dist/` to the `gh-pages` branch.
+3. GitHub Pages serves the updated `gh-pages` branch live within ~1 minute.
 
 ## MVP Configuration Notes
 
