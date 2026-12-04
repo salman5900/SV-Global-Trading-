@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
-import harvestSackImg from '../assets/hero/harvest-sack.png';
+import harvestSackImg from '../assets/hero/harvest-sack.webp';
 
 interface HeroSectionProps {
   onExploreCatalog?: () => void;
@@ -80,7 +80,9 @@ export function HeroSection({ onExploreCatalog }: HeroSectionProps) {
                   src={harvestSackImg}
                   alt=""
                   aria-hidden="true"
-                  decoding="sync"
+                  width={824}
+                  height={1024}
+                  decoding="async"
                   fetchPriority="high"
                   className="w-full max-h-[460px] sm:max-h-[540px] lg:max-h-[650px] h-auto object-contain object-top blur-[1.5px] opacity-95"
                 />
@@ -89,7 +91,9 @@ export function HeroSection({ onExploreCatalog }: HeroSectionProps) {
                 <img
                   src={harvestSackImg}
                   alt="Assorted almonds, walnuts, cashews, peanuts, and hazelnuts falling into a woven burlap sack"
-                  decoding="sync"
+                  width={824}
+                  height={1024}
+                  decoding="async"
                   fetchPriority="high"
                   className="absolute inset-0 w-full h-full object-contain object-top"
                   style={{

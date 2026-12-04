@@ -13,7 +13,7 @@ import {
   buildWhatsAppUrl,
   getProductBySlug,
 } from '../data/products';
-import { PRODUCT_IMAGES } from '../data/productImages';
+import { PRODUCT_IMAGES, preloadProductImage } from '../data/productImages';
 import { useProductModal, type MorphOrigin } from '../context/ProductModalContext';
 
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as const;
@@ -71,6 +71,11 @@ export function ProductFullscreenOverlay() {
     currentIndex >= 0
       ? PRODUCT_LINES[(currentIndex + 1) % PRODUCT_LINES.length]
       : null;
+
+  useEffect(() => {
+    if (prevProduct) preloadProductImage(prevProduct.slug);
+    if (nextProduct) preloadProductImage(nextProduct.slug);
+  }, [prevProduct, nextProduct]);
 
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;
@@ -187,6 +192,7 @@ export function ProductFullscreenOverlay() {
             key={product.slug}
             src={imageSrc}
             alt={product.name}
+            decoding="async"
             initial={{ scale: 1.05, opacity: 0.85 }}
             animate={
               isPresent

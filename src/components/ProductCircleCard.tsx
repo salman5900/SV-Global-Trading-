@@ -1,7 +1,10 @@
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import type { ProductLine } from '../data/products';
-import { PRODUCT_IMAGES } from '../data/productImages';
+import {
+  PRODUCT_THUMBNAILS,
+  preloadProductImage,
+} from '../data/productImages';
 import { useProductModal } from '../context/ProductModalContext';
 
 interface ProductCircleCardProps {
@@ -24,14 +27,28 @@ export function ProductCircleCard({
   index = 0,
 }: ProductCircleCardProps) {
   const circleRef = useRef<HTMLDivElement>(null);
+  const imgRef = useRef<HTMLImageElement>(null);
+  const [loaded, setLoaded] = useState(false);
   const { openProduct } = useProductModal();
-  const imageSrc = PRODUCT_IMAGES[product.slug];
+  const imageSrc = PRODUCT_THUMBNAILS[product.slug];
   const resolvedSize = sizeClass ?? DEFAULT_SIZE_MAP[product.circleSize];
+
+  useEffect(() => {
+    if (imgRef.current?.complete && imgRef.current.naturalWidth > 0) {
+      setLoaded(true);
+    }
+  }, [imageSrc]);
+
+  const handlePreload = () => {
+    preloadProductImage(product.slug);
+  };
 
   return (
     <button
       type="button"
       onClick={() => openProduct(product.slug, circleRef.current)}
+      onMouseEnter={handlePreload}
+      onFocus={handlePreload}
       aria-label={`Inspect ${product.name} (${product.category}) wholesale specifications`}
       className="group relative inline-flex flex-col items-center text-center focus-visible:outline-none"
     >
@@ -54,10 +71,18 @@ export function ProductCircleCard({
 
         <div className="relative h-full w-full overflow-hidden rounded-full bg-[#DAC09B]">
           <img
+            ref={imgRef}
             src={imageSrc}
             alt={product.name}
-            loading={index < 5 ? 'eager' : 'lazy'}
-            className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+            width={480}
+            height={480}
+            loading={index < 3 ? 'eager' : 'lazy'}
+            decoding="async"
+            onLoad={() => setLoaded(true)}
+            className={[
+              'h-full w-full object-cover transition-[transform,opacity] duration-500 ease-out group-hover:scale-110',
+              loaded ? 'opacity-100' : 'opacity-0',
+            ].join(' ')}
           />
 
           {/* Subtle hover inspection badge */}
