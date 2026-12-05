@@ -68,6 +68,10 @@ export function AboutPage() {
                     <span className="text-xs text-[#6E5846]">Inshell, Raw &amp; Roasted</span>
                   </li>
                   <li className="flex items-center justify-between py-2.5">
+                    <span>Seeds</span>
+                    <span className="text-xs text-[#6E5846]">Sunflower &amp; Pumpkin Seeds</span>
+                  </li>
+                  <li className="flex items-center justify-between py-2.5">
                     <span>Dried Fruits</span>
                     <span className="text-xs text-[#6E5846]">Black &amp; Golden Raisins</span>
                   </li>

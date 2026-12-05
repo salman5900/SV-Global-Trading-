@@ -1,5 +1,6 @@
 export type CommodityCategory =
   | 'Kernels & Inshell'
+  | 'Seeds'
   | 'Dried Fruits'
   | 'Pulses, Rice & Oil'
   | 'Chocolates'
@@ -28,6 +29,7 @@ export interface ProductLine {
 
 export const COMMODITY_CATEGORIES: CommodityCategory[] = [
   'Kernels & Inshell',
+  'Seeds',
   'Dried Fruits',
   'Pulses, Rice & Oil',
   'Chocolates',
@@ -72,7 +74,7 @@ export const PRODUCT_LINES: ProductLine[] = [
     parallaxSpeed: 16,
     imageName: 'walnut-kernel.jpg',
     specs: {
-      origins: 'Chile, USA, Ukraine (Indicative)',
+      origins: 'Chile, USA, China, Ukraine (Indicative)',
       grades: 'Extra Light Halves (ELH), Light Halves & Pieces (LHP)',
       packaging: '10 kg / 11.34 kg Vacuum-Sealed Cartons',
       shelfLife: '12 Months in cool, dry conditions',
@@ -90,8 +92,8 @@ export const PRODUCT_LINES: ProductLine[] = [
     parallaxSpeed: -16,
     imageName: 'pistachio-inshell.jpg',
     specs: {
-      origins: 'Iran, USA (Indicative)',
-      grades: 'Akbari, Fandoghi, Kaleh Ghouchi, California 21/25',
+      origins: 'USA, Turkey (Indicative)',
+      grades: 'Antep, Siirt, California 21/25, Extra Fancy',
       packaging: '10 kg / 25 kg / 50 kg Sacks or Master Cartons',
       shelfLife: '12–18 Months in dry storage',
     },
@@ -144,7 +146,7 @@ export const PRODUCT_LINES: ProductLine[] = [
     parallaxSpeed: -22,
     imageName: 'pistachio-kernel.jpg',
     specs: {
-      origins: 'Iran, USA, Turkey (Indicative)',
+      origins: 'USA, Turkey (Indicative)',
       grades: 'Extra Green / Green Peeled / Whole Kernel',
       packaging: '10 kg / 12.5 kg Vacuum Foil Packs in Cartons',
       shelfLife: '12 Months refrigerated or cool storage',
@@ -162,7 +164,7 @@ export const PRODUCT_LINES: ProductLine[] = [
     parallaxSpeed: -12,
     imageName: 'walnut-inshell.jpg',
     specs: {
-      origins: 'Chile, USA (Indicative)',
+      origins: 'Chile, USA, China (Indicative)',
       grades: 'Chandler / Howard — 30mm+, 32mm+, 34mm+',
       packaging: '25 kg / 50 kg Woven Polypropylene Bags',
       shelfLife: '12 Months in ventilated dry storage',
@@ -216,9 +218,45 @@ export const PRODUCT_LINES: ProductLine[] = [
     parallaxSpeed: -14,
     imageName: 'golden-raisins.jpg',
     specs: {
-      origins: 'Iran, India, South Africa (Indicative)',
+      origins: 'India, South Africa (Indicative)',
       grades: 'Golden Sultana / Choice Export Grade, Laser-Cleaned',
       packaging: '10 kg / 12.5 kg Poly-Lined Corrugated Cartons',
+      shelfLife: '12 Months in cool, dry storage (<18°C)',
+    },
+  },
+  {
+    slug: 'sunflower-seeds',
+    name: 'Sunflower Seeds',
+    category: 'Seeds',
+    shortTagline: 'Clean bakery and confectionery grade hulled sunflower kernels sourced from China.',
+    description:
+      'Color-sorted and dehulled to deliver uniform pale kernels with low moisture and crisp nutty flavor. Supplied in bulk export bags for commercial bakeries, snack roasters, and wholesale distributors.',
+    circleSize: 'md',
+    offsetY: 20,
+    parallaxSpeed: 15,
+    imageName: 'sunflower-seeds.webp',
+    specs: {
+      origins: 'China',
+      grades: 'Bakery Grade / Confectionery Grade — 99.95% Purity',
+      packaging: '25 kg Kraft Paper / PP Woven Bags or Vacuum Cartons',
+      shelfLife: '12 Months in cool, dry storage (<18°C)',
+    },
+  },
+  {
+    slug: 'pumpkin-seeds',
+    name: 'Pumpkin Seeds',
+    category: 'Seeds',
+    shortTagline: 'Rich emerald-green shine-skin and GWS pumpkin seed kernels sourced from China.',
+    description:
+      'Machine-cleaned and optical-sorted for intact flat pepitas with vibrant natural green color. Ideal for healthy snack blends, bakery toppings, and regional commodity wholesale.',
+    circleSize: 'md',
+    offsetY: -18,
+    parallaxSpeed: -14,
+    imageName: 'pumpkin-seeds.webp',
+    specs: {
+      origins: 'China',
+      grades: 'Grade AA / Grade A — Shine Skin & GWS Kernels (99.9% Purity)',
+      packaging: '25 kg Vacuum-Packed Cartons or Multi-Wall Kraft Bags',
       shelfLife: '12 Months in cool, dry storage (<18°C)',
     },
   },

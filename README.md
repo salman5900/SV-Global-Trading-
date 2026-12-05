@@ -22,10 +22,10 @@ B2B international commodity trading web application (MVP) for **S V Global Tradi
 
 - **Home (`/`)**:
   - Editorial split Hero with staggered GPU-accelerated entrance animations and unified gravity-settle harvest imagery.
-  - Asymmetric, non-conventional **Product Constellation** displaying all 15 **Product Lines**, led by our top-selling nuts and kernels.
+  - Asymmetric, non-conventional **Product Constellation** displaying all 17 **Product Lines**, led by our top-selling nuts and kernels.
   - Company capability overview and Trade Inquiry call-to-action.
 - **Product Catalog (`/products`)**:
-  - Category-filterable **Trade Catalog** (`All`, `Kernels & Inshell`, `Dried Fruits`, `Pulses, Rice & Oil`, `Chocolates`, `Fresh Eggs`) in a uniform responsive grid.
+  - Category-filterable **Trade Catalog** (`All`, `Kernels & Inshell`, `Seeds`, `Dried Fruits`, `Pulses, Rice & Oil`, `Chocolates`, `Fresh Eggs`) in a uniform responsive grid.
 - **Fullscreen Product Dossier (`/products/:slug`)**:
   - Clicking any circular product card expands radially from the click origin into a full-viewport split view with an edge-blended macro photograph on the left, indicative wholesale specifications (`Typical Origins`, `Available Grades`, `Bulk Packaging`, `Shelf Life & Storage`), keyboard navigation (`Esc`, `ArrowLeft`, `ArrowRight`), and a smooth blur-dissolve close transition back to the catalog.
 - **About (`/about`)**:
@@ -40,6 +40,7 @@ B2B international commodity trading web application (MVP) for **S V Global Tradi
 | Commodity Category | Product Lines |
 | --- | --- |
 | **Kernels & Inshell** | Almond Kernel, Walnut Kernel, Pistachio Inshell, Cashew Kernel, Roasted Cashew, Pistachio Kernel, Apricot Kernel, Walnut Inshell |
+| **Seeds** | Sunflower Seeds, Pumpkin Seeds (China Origin) |
 | **Dried Fruits** | Black Raisins, Golden Raisins |
 | **Pulses, Rice & Oil** | Pulses, Rice, Cooking Oil |
 | **Chocolates** | Chocolates |

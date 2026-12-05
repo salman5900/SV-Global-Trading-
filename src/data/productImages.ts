@@ -8,6 +8,8 @@ import roastedCashewImg from '../assets/products/roasted-cashew.webp';
 import pistachioInshellImg from '../assets/products/pistachio-inshell.webp';
 import blackRaisinsImg from '../assets/products/black-raisins.webp';
 import goldenRaisinsImg from '../assets/products/golden-raisins.webp';
+import sunflowerSeedsImg from '../assets/products/sunflower-seeds.webp';
+import pumpkinSeedsImg from '../assets/products/pumpkin-seeds.webp';
 import pulsesImg from '../assets/products/pulses.webp';
 import riceImg from '../assets/products/rice.webp';
 import cookingOilImg from '../assets/products/cooking-oil.webp';
@@ -24,6 +26,8 @@ import roastedCashewThumb from '../assets/products/thumbs/roasted-cashew.webp';
 import pistachioInshellThumb from '../assets/products/thumbs/pistachio-inshell.webp';
 import blackRaisinsThumb from '../assets/products/thumbs/black-raisins.webp';
 import goldenRaisinsThumb from '../assets/products/thumbs/golden-raisins.webp';
+import sunflowerSeedsThumb from '../assets/products/thumbs/sunflower-seeds.webp';
+import pumpkinSeedsThumb from '../assets/products/thumbs/pumpkin-seeds.webp';
 import pulsesThumb from '../assets/products/thumbs/pulses.webp';
 import riceThumb from '../assets/products/thumbs/rice.webp';
 import cookingOilThumb from '../assets/products/thumbs/cooking-oil.webp';
@@ -41,6 +45,8 @@ export const PRODUCT_IMAGES: Record<string, string> = {
   'walnut-inshell': walnutInshellImg,
   'black-raisins': blackRaisinsImg,
   'golden-raisins': goldenRaisinsImg,
+  'sunflower-seeds': sunflowerSeedsImg,
+  'pumpkin-seeds': pumpkinSeedsImg,
   pulses: pulsesImg,
   rice: riceImg,
   'cooking-oil': cookingOilImg,
@@ -59,6 +65,8 @@ export const PRODUCT_THUMBNAILS: Record<string, string> = {
   'walnut-inshell': walnutInshellThumb,
   'black-raisins': blackRaisinsThumb,
   'golden-raisins': goldenRaisinsThumb,
+  'sunflower-seeds': sunflowerSeedsThumb,
+  'pumpkin-seeds': pumpkinSeedsThumb,
   pulses: pulsesThumb,
   rice: riceThumb,
   'cooking-oil': cookingOilThumb,
